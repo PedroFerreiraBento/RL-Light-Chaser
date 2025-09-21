@@ -1,0 +1,13 @@
+# Python 3.12 compatible stack (Arcade + Pymunk + RL extras)
+arcade==3.0.0
+# Arcade 3.0.0 requires pymunk ~=6.9.0
+pymunk>=6.9.0,<7
+
+# NumPy: 3.12 possui wheels para 1.26.x e 2.x
+numpy>=1.26,<3
+
+# Extras (opcional, suportados no Python 3.12)
+gymnasium==0.29.1
+matplotlib>=3.8
+plotly>=5.22
+stable-baselines3==2.3.2

@@ -1,0 +1,11 @@
+{
+  "probs": [0.1, 0.25, 0.05, 0.4, 0.2],
+  "rng_seed": 123,
+  "autoplay": {
+    "enabled": true,
+    "epsilon": 0.2,
+    "interval_sec": 0.15,
+    "episode_length": 200,
+    "ema_alpha": 0.1
+  }
+}
